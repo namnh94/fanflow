@@ -1,0 +1,32 @@
+```
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.xccheckout
+*.moved-aside
+*.orig
+*.rej
+
+# Swift
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
+
+# Build artifacts
+build/
+DerivedData/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
